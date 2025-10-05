@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(pokemon-go.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    width: 70%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.container img{
+    width: 10%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: #ffffff solid 1px;
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+    filter: grayscale(1);
+}
+
+.container img:hover{
+    width: 40%;
+    filter: grayscale(0);
+}
+
